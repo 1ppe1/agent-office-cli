@@ -1,0 +1,10 @@
+{
+  "name": "agent-office-cli",
+  "version": "1.0.0",
+  "description": "AIエージェントの稼働状況をターミナルのドット絵オフィスで見るCLI",
+  "type": "module",
+  "bin": { "agent-office": "bin/agent-office.js" },
+  "files": ["bin", "src", "README.md"],
+  "scripts": { "start": "node bin/agent-office.js", "demo": "node bin/agent-office.js demo", "test": "node --test" },
+  "engines": { "node": ">=20" }
+}
